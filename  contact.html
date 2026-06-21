@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Asifiwe Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <h2>🏠</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="my_projects.html">Portfolio</a></li>
+        <li><a href="about_me.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="contact-container">
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <h1>Get In Touch</h1>
+      <div class="contact-info">
+        <p><strong>Contact Email:</strong></p>
+        <p>asifiwe.briella31@ntare-louisenlund.org</p>
+        <a href="mailto:asifiwe.briella31@ntare-louisenlund.org" class="email-link">Send Email</a>
+      </div>
+    </section>
+
+    <!-- Music Playlist Section -->
+    <section class="music-section">
+      <h2>🎵 My Favorite Playlist</h2>
+      <div class="playlist-container">
+        <div class="player-controls">
+          <button id="playBtn">▶ Play</button>
+          <button id="pauseBtn">⏸ Pause</button>
+        </div>
+
+        <div class="current-track">
+          <p>Now Playing:</p>
+          <p id="currentTrack">Chicago</p>
+        </div>
+
+        <ul class="playlist">
+          <li><span>1</span> 🎵 Chicago</li>
+          <li><span>2</span> 🎵 Billie Jean</li>
+          <li><span>3</span> 🎵 Kal Ho Naa Ho</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- School Information Section -->
+    <section class="school-section">
+      <h2>School Information</h2>
+      <div class="school-info">
+        <p><strong>School:</strong> Ntare Louisenlund School</p>
+        <p><strong>Student:</strong> Asifiwe (Briella)</p>
+        <p style="margin-top: 20px; font-size: 0.95em; color: #666;">
+          Thank you for visiting my portfolio! Feel free to reach out with any questions or opportunities.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Audio Element for Music Playlist -->
+  <audio id="audioPlayer" style="display: none;"></audio>
+
+  <script src="contact-script.js"></script>
+</body>
+</html>

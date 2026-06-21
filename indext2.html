@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <title>Home - My STEM Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <h2>🏠</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="my_projects.html">Portfolio</a></li>
+        <li><a href="about_me.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- CAROUSEL SECTION -->
+    <section class="carousel-section">
+
+      <!-- TEXT OVERLAY WITH ORBITING PHOTO -->
+      <div class="carousel-overlay-text">
+        <div class="orbit-container">
+          <img src="https://fcsqbqyomghwjhlnmvgn.supabase.co/storage/v1/object/public/attachments/7dd01f44-21cc-4695-86cb-704d010e909b.png" alt="Asifiwe" class="spinning-photo">
+        </div>
+        <h1>
+          Welcome<br>
+          To my<br>
+          World
+        </h1>
+      </div>
+
+      <!-- CAROUSEL CONTAINER -->
+      <div class="carousel-container">
+
+        <!-- CAROUSEL -->
+        <div class="carousel">
+          <div class="carousel-item" data-index="1">
+            <img src="https://i.imgur.com/K9sPQF3.jpeg" alt="Asifiwe Sunset Sky">
+          </div>
+          <div class="carousel-item" data-index="2">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" alt="Space 2">
+          </div>
+          <div class="carousel-item" data-index="3">
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=800" alt="Space 3">
+          </div>
+          <div class="carousel-item" data-index="4">
+            <img src="https://images.unsplash.com/photo-1444080748397-f442aa95c3e5?w=800" alt="Space 4">
+          </div>
+          <div class="carousel-item" data-index="5">
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=800" alt="Space 5">
+          </div>
+          <div class="carousel-item" data-index="6">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800" alt="Nature 6">
+          </div>
+        </div>
+
+        <!-- CAROUSEL BUTTONS -->
+        <button class="carousel-btn" id="prevBtn">❮</button>
+        <button class="carousel-btn" id="nextBtn">❯</button>
+
+      </div>
+
+      <!-- CAROUSEL INDICATORS (dots) -->
+      <div class="carousel-indicators">
+        <span class="indicator" data-index="1"></span>
+        <span class="indicator" data-index="2"></span>
+        <span class="indicator" data-index="3"></span>
+        <span class="indicator" data-index="4"></span>
+        <span class="indicator" data-index="5"></span>
+        <span class="indicator" data-index="6"></span>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
